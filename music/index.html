@@ -5,6 +5,11 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Shrinivasa PH — Singer, Musician & Music Director</title>
 <meta name="description" content="Singer, musician and music director from Bengaluru. Covers, original compositions, and music direction for films, plays and short movies."/>
+<link rel="canonical" href="https://shrinivasaph.github.io/music/">
+<meta property="og:title" content="Shrinivasa PH — Singer, Musician & Music Director">
+<meta property="og:description" content="Covers, original compositions, and music direction for films, plays and short movies.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shrinivasaph.github.io/music/">
 <meta content="#c9a24b" name="theme-color"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -109,7 +114,21 @@
     transition: background 0.25s, color 0.25s;
   }
   .nav-links a:hover { background: rgba(201, 162, 75, 0.14); color: #8a6a24; }
-  @media (max-width: 560px) { .nav-links a { padding: 8px 10px; font-size: 0.8rem; } }
+  .nav-links a.persona-pill {
+    color: #2740b8;
+    background: rgba(61, 90, 241, 0.10);
+    border: 1px solid rgba(61, 90, 241, 0.32);
+    border-radius: 999px;
+    margin-left: 6px;
+    transition: background 0.25s, color 0.25s, box-shadow 0.25s;
+  }
+  .nav-links a.persona-pill i { font-size: 0.75em; margin-left: 2px; }
+  .nav-links a.persona-pill:hover {
+    color: #fff;
+    background: linear-gradient(120deg, #3d5af1, #06b6d4);
+    box-shadow: 0 6px 18px rgba(61, 90, 241, 0.32);
+  }
+  @media (max-width: 560px) { .nav-links a { padding: 8px 10px; font-size: 0.8rem; } .nav-links a.persona-pill { padding: 8px 12px; margin-left: 2px; } }
 
   /* ============ HERO ============ */
   .hero { text-align: center; padding: 78px 20px 30px; position: relative; }
@@ -515,6 +534,7 @@
       <li><a href="#about">About</a></li>
       <li><a href="#portfolio">Works</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><a href="/" class="persona-pill" title="Switch to my data science profile">📊 Data Science <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a></li>
     </ul>
   </div>
 </nav>
