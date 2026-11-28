@@ -1,0 +1,62 @@
+,Batch,Name,Pay_Status,Rec_Date,Amount,Course,Course Status
+0,11/01/25,Rahul,Received,20/02/26 0:00,4000,DA,Completed
+1,11/01/25,Vivek,Received,23/02/26 0:00,4000,DA,Completed
+2,11/01/25,Tilak,Received,23/02/26 0:00,4000,DA,Completed
+3,11/01/25,Bhavani,Received,23/02/26 0:00,4000,DA,Completed
+4,11/01/25,Bhavana,Received,23/02/26 0:00,4000,DA,Completed
+5,11/01/25,Bharath,Received,20/03/26 0:00,4000,DA,Completed
+6,11/01/25,Rajendra,Received,10/04/26 0:00,4000,DA,Completed
+7,11/01/25,Chethan,Received,10/04/26 0:00,4000,DS,Completed
+8,11/01/25,Shreyas,Received,10/04/26 0:00,4000,DS,Completed
+9,11/01/25,Nithya,Received,10/04/26 0:00,4000,DS,Completed
+10,11/01/25,Pruthvi,Received,10/04/26 0:00,4000,DS,Completed
+11,12/01/25,Sushmitha,Received,,4000,DA,Completed
+12,12/01/25,Sushmitha2,Received,,4000,DA,Completed
+13,12/01/25,Punith,Received,,4000,DA,Completed
+14,12/01/25,Niranjan,Received,,4000,DA,Completed
+15,12/01/25,Rajesh,Received,,4000,DA,Completed
+16,12/01/25,Rangappa,Received,,4000,DA,Completed
+17,12/01/25,Nithin,Received,,4000,DA,Completed
+18,12/01/25,Suraj,Received,,4000,DA,Completed
+19,12/01/25,Puttaraju,Received,,4000,DA,Completed
+20,12/01/25,Lokesh,Received,,4000,DA,Completed
+21,12/01/25,Sahana,Received,,4000,DA,Completed
+22,12/01/25,Priyanka,Received,,4000,DA,Completed
+23,12/01/25,Mallikarjun,Gone,,4000,DA,Completed
+24,12/01/25,Rashmitha,Pending,,4000,DS,Completed
+25,12/01/25,Ajith,Gone,,4000,DA,Completed
+26,12/01/25,Poorvika,Gone,,4000,DA,Completed
+27,2/25/2026,VANAJAKSHI P,Received,9/21/2026,3000,DA,Completed
+28,2/25/2026,NISARGA V,Received,9/21/2026,3000,DA,Completed
+29,2/25/2026,SHILPA NINGEGOWDA,Received,9/21/2026,3000,DA,Completed
+30,2/25/2026,Sagar,Received,10/01/26,3000,DA,Completed
+31,2/25/2026,Harshavardhan,Received,9/21/2026,3000,DA,Completed
+32,2/25/2026,Asha,Received,9/21/2026,3000,DA,Completed
+33,2/25/2026,Suraj,Gone,,3000,DA,Completed
+34,2/25/2026,Umesh,Received,9/21/2026,3000,DA,Completed
+35,2/25/2026,Dayana,Received,9/21/2026,3000,DA,Completed
+36,2/25/2026,Nandini,Gone,,3000,DA,Completed
+37,2/25/2026,Aishwarya,Received,9/21/2026,3000,DA,Completed
+38,2/25/2026,Varshini,Gone,,3000,DA,Completed
+39,04/10/26,Guru Basava,Stopped,,4000,DA,Stopped
+40,04/10/26,Megha,Stopped,,4000,DA,Stopped
+41,04/10/26,Sushma,Stopped,,4000,DA,Stopped
+42,04/10/26,Rachana,Stopped,,4000,DA,Stopped
+43,04/10/26,Sushma,Stopped,,4000,DA,Stopped
+44,04/10/26,Shantha,Stopped,,4000,DA,Stopped
+45,04/10/26,Dhanush,Stopped,,4000,DA,Stopped
+46,04/10/26,Shekhar,Stopped,,4000,DA,Stopped
+47,04/10/26,Gopal,Stopped,,4000,DA,Stopped
+48,04/10/26,Rahul,Stopped,,4000,DA,Stopped
+49,04/10/26,Rajesh,Stopped,,4000,DA,Stopped
+52,04/10/26,Sudarshan,Received,10/01/26,3000,DA,Completed
+55,9/14/2026,Shashank,Pending,,4000,DA,Ongoing
+58,9/14/2026,Nishal,Pending,,4000,DA,Ongoing
+61,9/14/2026,Nisarga Shetty,Pending,,4000,DA,Ongoing
+64,09/01/26,Dundushree,Pending,,4000,DA,Ongoing
+67,09/01/26,Ranjitha,Pending,,4000,DA,Ongoing
+70,09/01/26,Anjali,Pending,,4000,DA,Ongoing
+73,09/01/26,Chandrakala,Pending,,4000,DA,Ongoing
+76,09/01/26,Kavana,Pending,,4000,DA,Ongoing
+79,09/01/26,Nethravathi,Pending,,4000,DA,Ongoing
+82,09/01/26,Shobha,Pending,,4000,DA,Ongoing
